@@ -1,0 +1,9 @@
+Django>=4.2,<5.0
+djangorestframework>=3.14
+django-cors-headers>=4.3
+celery[redis]>=5.3
+redis>=5.0
+psycopg2-binary>=2.9
+python-decouple>=3.8
+dj-database-url>=2.1
+django-extensions>=3.2
